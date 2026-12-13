@@ -49,7 +49,7 @@ run, so a change to one takes effect here at once.
 
 Parallel agent sessions each work in a slot of the agent worktree pool
 (`task agent:start`; see `~/projects/agent-worktrees/README.md`), configured by
-`.agent-worktrees.toml`. A slot is at `~/agent-worktrees/appconfig/slot-NN`,
+`.agent-worktrees.toml`. A slot is at `~/agent-worktrees/go/appconfig/slot-NN`,
 so a path to anything outside the repository must not be relative: each slot
 gets its own `go.work`, written from the main checkout's with the slot's path
 in place of the main checkout's.
